@@ -1,0 +1,3 @@
+
+在MyEclipse中   在主界面工具栏 进入windows下Preference，在Java下选Installed JREs,ADD->Standred VMs(ADD JRE下JRE Type选择)
+     ->next->选择JRE Home的Directory(Directory目录为安装java jdk的位置)->选中刚加的jdk(√)->finish
